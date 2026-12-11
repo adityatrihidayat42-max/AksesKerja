@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp"
+    android:orientation="horizontal">
+
+    <TextView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/akColorPrimarySoft"
+        android:contentDescription="Asisten AI"
+        android:gravity="center"
+        android:text="AI"
+        android:textColor="?attr/akColorPrimary"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/chatAiText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:background="?attr/akAiBubbleBackground"
+        android:lineSpacingExtra="2dp"
+        android:maxWidth="300dp"
+        android:paddingStart="14dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="10dp"
+        android:text="Halo! Ada yang bisa saya bantu?"
+        android:textColor="?attr/akColorTextPrimary"
+        android:textSize="14sp" />
+</LinearLayout>

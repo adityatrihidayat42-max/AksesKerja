@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AksesKerja</string>
+    <string name="app_tagline">Kesempatan kerja untuk semua</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_jobs">Lowongan</string>
+    <string name="nav_ai">AI Assistant</string>
+    <string name="nav_cv">CV</string>
+    <string name="nav_profile">Profil</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_bookmark">Simpan lowongan</string>
+    <string name="cd_send">Kirim pesan</string>
+    <string name="cd_filter">Buka filter lowongan</string>
+    <string name="cd_share">Bagikan lowongan</string>
+    <string name="cd_profile_photo">Foto profil pengguna</string>
+    <string name="cd_company_logo">Logo perusahaan</string>
+    <string name="loading">Memuat</string>
+    <string name="demo_badge">Simulasi lokal</string>
+</resources>

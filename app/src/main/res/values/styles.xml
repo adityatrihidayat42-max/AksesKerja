@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">@color/ak_bg</item>
+        <item name="android:colorAccent">@color/ak_blue</item>
+        <item name="android:colorPrimary">@color/ak_blue</item>
+        <item name="android:colorPrimaryDark">@color/ak_blue_dark</item>
+        <item name="android:statusBarColor">@color/ak_bg</item>
+        <item name="android:navigationBarColor">@color/ak_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+
+        <item name="akColorPrimary">@color/ak_blue</item>
+        <item name="akColorPrimaryDark">@color/ak_blue_dark</item>
+        <item name="akColorOnPrimary">@color/ak_white</item>
+        <item name="akColorPrimarySoft">@color/ak_blue_soft</item>
+        <item name="akColorBackground">@color/ak_bg</item>
+        <item name="akColorSurface">@color/ak_white</item>
+        <item name="akColorTextPrimary">@color/ak_text</item>
+        <item name="akColorTextSecondary">@color/ak_text_secondary</item>
+        <item name="akColorBorder">@color/ak_border</item>
+        <item name="akColorChip">@color/ak_chip</item>
+        <item name="akColorSuccess">@color/ak_success</item>
+        <item name="akColorSuccessSoft">@color/ak_success_soft</item>
+        <item name="akColorWarning">@color/ak_warning</item>
+        <item name="akColorWarningSoft">@color/ak_warning_soft</item>
+        <item name="akColorDanger">@color/ak_danger</item>
+        <item name="akColorDangerSoft">@color/ak_danger_soft</item>
+        <item name="akColorPurple">@color/ak_purple</item>
+        <item name="akColorPurpleSoft">@color/ak_purple_soft</item>
+        <item name="akCardBackground">@drawable/bg_card</item>
+        <item name="akInputBackground">@drawable/bg_input</item>
+        <item name="akChipBackground">@drawable/bg_chip</item>
+        <item name="akSelectedChipBackground">@drawable/bg_chip_selected</item>
+        <item name="akNavBackground">@drawable/bg_nav</item>
+        <item name="akAiBubbleBackground">@drawable/bg_bubble_ai</item>
+    </style>
+
+    <style name="AppTheme.HighContrast" parent="AppTheme">
+        <item name="android:windowBackground">@color/ak_hc_bg</item>
+        <item name="android:colorAccent">@color/ak_hc_primary</item>
+        <item name="android:colorPrimary">@color/ak_hc_primary</item>
+        <item name="android:colorPrimaryDark">@color/ak_hc_bg</item>
+        <item name="android:statusBarColor">@color/ak_hc_bg</item>
+        <item name="android:navigationBarColor">@color/ak_hc_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:alertDialogTheme">@style/AkDialogHighContrast</item>
+
+        <item name="akColorPrimary">@color/ak_hc_primary</item>
+        <item name="akColorPrimaryDark">@color/ak_hc_primary</item>
+        <item name="akColorOnPrimary">@color/ak_hc_on_primary</item>
+        <item name="akColorPrimarySoft">@color/ak_hc_soft</item>
+        <item name="akColorBackground">@color/ak_hc_bg</item>
+        <item name="akColorSurface">@color/ak_hc_surface</item>
+        <item name="akColorTextPrimary">@color/ak_hc_text</item>
+        <item name="akColorTextSecondary">@color/ak_hc_secondary</item>
+        <item name="akColorBorder">@color/ak_hc_border</item>
+        <item name="akColorChip">@color/ak_hc_soft</item>
+        <item name="akColorSuccess">@color/ak_hc_success</item>
+        <item name="akColorSuccessSoft">@color/ak_hc_soft</item>
+        <item name="akColorWarning">@color/ak_hc_primary</item>
+        <item name="akColorWarningSoft">@color/ak_hc_soft</item>
+        <item name="akColorDanger">@color/ak_hc_danger</item>
+        <item name="akColorDangerSoft">@color/ak_hc_soft</item>
+        <item name="akColorPurple">@color/ak_hc_primary</item>
+        <item name="akColorPurpleSoft">@color/ak_hc_soft</item>
+        <item name="akCardBackground">@drawable/bg_card_hc</item>
+        <item name="akInputBackground">@drawable/bg_input_hc</item>
+        <item name="akChipBackground">@drawable/bg_chip_hc</item>
+        <item name="akSelectedChipBackground">@drawable/bg_chip_selected_hc</item>
+        <item name="akNavBackground">@drawable/bg_nav_hc</item>
+        <item name="akAiBubbleBackground">@drawable/bg_bubble_ai_hc</item>
+    </style>
+
+    <style name="AkButton.Danger" parent="AkButton.Soft">
+        <item name="android:backgroundTint">?attr/akColorDangerSoft</item>
+        <item name="android:textColor">?attr/akColorDanger</item>
+    </style>
+
+    <style name="AppTheme.Splash" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+    </style>
+
+    <style name="AkDialogHighContrast" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/ak_hc_primary</item>
+    </style>
+
+    <style name="AkText" />
+
+    <style name="AkText.Title">
+        <item name="android:textColor">?attr/akColorTextPrimary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="AkText.Section">
+        <item name="android:textColor">?attr/akColorTextPrimary</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="AkText.Body">
+        <item name="android:textColor">?attr/akColorTextSecondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <style name="AkButton.Primary" parent="@android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:backgroundTint">?attr/akColorPrimary</item>
+        <item name="android:textColor">?attr/akColorOnPrimary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="AkButton.Soft" parent="@android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:backgroundTint">?attr/akColorPrimarySoft</item>
+        <item name="android:textColor">?attr/akColorPrimary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="AkInput" parent="@android:style/Widget.Material.EditText">
+        <item name="android:background">?attr/akInputBackground</item>
+        <item name="android:textColor">?attr/akColorTextPrimary</item>
+        <item name="android:textColorHint">?attr/akColorTextSecondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="AkChip" parent="@android:style/Widget.Material.Button">
+        <item name="android:background">?attr/akChipBackground</item>
+        <item name="android:textColor">?attr/akColorTextPrimary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">38dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+</resources>

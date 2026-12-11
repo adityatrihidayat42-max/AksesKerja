@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="akColorPrimary" format="color" />
+    <attr name="akColorPrimaryDark" format="color" />
+    <attr name="akColorOnPrimary" format="color" />
+    <attr name="akColorPrimarySoft" format="color" />
+    <attr name="akColorBackground" format="color" />
+    <attr name="akColorSurface" format="color" />
+    <attr name="akColorTextPrimary" format="color" />
+    <attr name="akColorTextSecondary" format="color" />
+    <attr name="akColorBorder" format="color" />
+    <attr name="akColorChip" format="color" />
+    <attr name="akColorSuccess" format="color" />
+    <attr name="akColorSuccessSoft" format="color" />
+    <attr name="akColorWarning" format="color" />
+    <attr name="akColorWarningSoft" format="color" />
+    <attr name="akColorDanger" format="color" />
+    <attr name="akColorDangerSoft" format="color" />
+    <attr name="akColorPurple" format="color" />
+    <attr name="akColorPurpleSoft" format="color" />
+    <attr name="akCardBackground" format="reference" />
+    <attr name="akInputBackground" format="reference" />
+    <attr name="akChipBackground" format="reference" />
+    <attr name="akSelectedChipBackground" format="reference" />
+    <attr name="akNavBackground" format="reference" />
+    <attr name="akAiBubbleBackground" format="reference" />
+</resources>
